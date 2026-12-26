@@ -1,0 +1,5 @@
+# Signing keys & build outputs
+*.keystore
+*.jks
+*.apk
+android/build/
